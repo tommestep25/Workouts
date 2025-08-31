@@ -10,7 +10,7 @@ interface TimeSlots {
   lunch: string;
   snack: string;
   preworkout: string;
-  gym: string;
+  gym: string; 
   postworkout: string;
   sleep: string;
 }
